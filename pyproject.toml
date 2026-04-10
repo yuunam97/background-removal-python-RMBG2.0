@@ -1,7 +1,7 @@
 [project]
-name = "learning-projects"
+name = "background-removal-python-rmbg2-0"
 version = "0.1.0"
-description = "Add your description here"
+description = "Gradio app for background removal using briaai/RMBG-2.0"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
